@@ -1,0 +1,532 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #000;
+    color: #fff;
+    line-height: 1.6;
+}
+
+/* Header Styles */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    border-bottom: 2px solid;
+    border-image: linear-gradient(90deg, 
+        cyan, magenta, yellow, cyan, magenta, yellow
+    ) 1;
+}
+
+/* Logo Styles */
+.logo {
+    font-family: 'Abril Fatface', serif;
+    font-weight: bold;
+    font-size: 1.8em;
+    color: #fff;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.logo:hover {
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.7),
+                 0 0 20px rgba(255, 255, 255, 0.5),
+                 0 0 30px rgba(174, 174, 174, 0.3);
+    transform: scale(1.05);
+}
+
+.logo i {
+    font-style: italic;
+}
+
+.logo .n {
+    color: cyan;
+}
+
+.logo .f {
+    color: magenta;
+}
+
+.logo .s {
+    color: yellow;
+}
+
+/* Tagline Styles */
+.tagline {
+    flex: 1;
+    text-align: center;
+    font-size: 1.1em;
+}
+
+.hue .h { color: cyan; }
+.hue .u { color: magenta; }
+.hue .e { color: yellow; }
+
+/* Navigation Styles */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    position: relative;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+nav a:hover, 
+nav a.active {
+    color: #ffffff;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.8),
+                 0 0 20px rgba(255, 255, 255, 0.6),
+                 0 0 30px rgba(255, 255, 255, 0.4);
+    transform: scale(1.05);
+}
+
+/* Home Page Styles */
+.home .intro {
+  display: flex;
+  flex-wrap: wrap;      /* allows boxes to move to the next line on smaller screens */
+  justify-content: center;
+  gap: 40px;
+  padding: 60px 20px;
+}
+
+
+/* Box Background Images */
+.box {
+  border: 2px solid;
+  border-image: linear-gradient(135deg, cyan, magenta, yellow) 1;
+  padding: 20px;
+  width: 250px;
+  transition: transform 0.3s ease;
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+  animation: borderGlow 3s ease-in-out infinite alternate;
+}
+
+.video-box {
+  position: relative;
+  overflow: hidden;
+}
+
+.bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;  /* makes video behave like a background image */
+  z-index: -1;
+  opacity: 0.5;       /* optional: dim the video for text readability */
+}
+
+/* Optional dark overlay for text readability */
+.box::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: -1;
+}
+
+.box:hover {
+    transform: translateY(-5px);
+}
+
+@keyframes borderGlow {
+    0% {
+        border-image: linear-gradient(135deg, 
+            cyan, magenta, yellow, cyan, magenta, yellow
+        ) 1;
+    }
+    100% {
+        border-image: linear-gradient(135deg, 
+            yellow, cyan, magenta, yellow, cyan, magenta
+        ) 1;
+    }
+}
+
+.banner {
+    display: block;
+    width: 100%;
+    margin-top: 40px;
+}
+
+/* About Page Styles */
+.about h1 {
+    font-family: 'Abril Fatface', serif;
+    text-align: center;
+    margin-top: 40px;
+    font-size: 2.5em;
+    color: #ffffff;
+}
+
+.creators {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px;
+}
+
+.creator {
+    border: 2px solid;
+    border-image: linear-gradient(135deg, 
+        cyan, magenta, yellow, cyan, magenta, yellow
+    ) 1;
+    width: 280px;
+    padding: 20px;
+    transition: transform 0.3s ease;
+    background: linear-gradient(135deg, 
+        rgba(0, 255, 255, 0.05), 
+        rgba(255, 0, 255, 0.05), 
+        rgba(255, 255, 0, 0.05)
+    );
+    animation: borderGlow 3s ease-in-out infinite alternate;
+}
+
+.creator:hover {
+    transform: translateY(-5px);
+}
+
+/* Infuse Section Styles */
+.infuse-section {
+    padding: 60px 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.infuse-heading {
+    font-family: 'Abril Fatface', serif;
+    text-align: center;
+    font-size: 3em;
+    margin-bottom: 40px;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.infuse-heading i {
+    font-style: italic;
+}
+
+.infuse-heading .n {
+    color: cyan;
+}
+
+.infuse-heading .f {
+    color: magenta;
+}
+
+.infuse-heading .s {
+    color: yellow;
+}
+
+.paragraphs-container {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.paragraph-box {
+    flex: 1;
+    padding: 25px;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.paragraph-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(255, 255, 255, 0.2);
+}
+
+.paragraph-box h3 {
+    font-family: 'Abhaya Libre', serif;
+    font-weight: 800;
+    margin-top: 0;
+    color: #ffffff;
+    font-size: 1.4em;
+    margin-bottom: 15px;
+}
+
+.paragraph-box p {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+/* Info Page Styles */
+.info-boxes {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 60px;
+}
+
+.info-card {
+    border: 2px solid #fff;
+    padding: 20px;
+    width: 280px;
+    text-align: center;
+    position: relative;
+    padding-top: 70px;
+    transition: transform 0.3s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+}
+
+.info-card.blue { 
+    border-color: cyan; 
+}
+
+.info-card.pink { 
+    border-color: magenta; 
+}
+
+.info-card.yellow { 
+    border-color: #ffed00; 
+}
+
+/* Icon Styles - Preserved for art page */
+.info-card i {
+    position: absolute;
+    top: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 3.5rem;
+    background: #000;
+    padding: 0 15px;
+    border-radius: 50%;
+    box-shadow: 0 0 0 5px #000;
+}
+
+.info-card.blue i { 
+    color: cyan; 
+}
+
+.info-card.pink i { 
+    color: magenta; 
+}
+
+.info-card.yellow i { 
+    color: #ffed00; 
+}
+
+/* Info Card Typography */
+.info-card h3 {
+    font-family: 'Abhaya Libre', serif;
+    font-weight: 800;
+}
+
+.info-card p {
+    font-family: 'Poppins', sans-serif;
+}
+
+.info-card p::first-letter {
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+.info-card.blue h3 {
+    color: cyan;
+}
+
+.info-card.pink h3 {
+    color: magenta;
+}
+
+.info-card.yellow h3 {
+    color: #ffed00;
+}
+
+.learn {
+    display: inline-block;
+    margin-top: 15px;
+    border: 1px solid #fff;
+    padding: 8px 16px;
+    color: #fff;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.learn:hover {
+    background-color: #fff;
+    color: #000;
+}
+
+/* Gallery Styles */
+.gallery-page {
+    background-color: #000;
+}
+
+.page-title {
+    font-family: 'Abril Fatface', serif;
+    text-align: center;
+    margin-top: 40px;
+    color: #ffffff;
+    font-size: 2.2em;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 50px;
+}
+
+.gallery img {
+    width: 320px;
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #ffffff;
+}
+
+.wide-layout img:first-child {
+    width: 600px;
+}
+
+/* Lightbox Styles */
+.lightbox:target {
+    visibility: visible;
+    opacity: 1;
+}
+
+.lightbox {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 1000;
+}
+
+.lightbox img {
+    max-width: 80%;
+    max-height: 80%;
+    border-radius: 10px;
+}
+
+.close {
+    position: fixed;
+    top: 20px;
+    right: 30px;
+    width: 40px;
+    height: 40px;
+    background: #fff;
+    text-decoration: none;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #000;
+    font-weight: bold;
+    z-index: 1001;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 20px;
+    }
+    
+    .logo {
+        font-size: 1.5em;
+    }
+    
+    .tagline {
+        font-size: 1em;
+    }
+    
+    nav ul {
+        gap: 15px;
+    }
+    
+    .home .intro {
+        flex-direction: column;
+        align-items: center;
+        padding: 40px 20px;
+    }
+    
+    .paragraphs-container {
+        flex-direction: column;
+    }
+    
+    .infuse-heading {
+        font-size: 2.2em;
+    }
+    
+    .info-boxes {
+        flex-direction: column;
+        align-items: center;
+        padding: 40px 20px;
+    }
+    
+    .creators {
+        padding: 20px;
+    }
+    
+    .gallery {
+        padding: 30px 20px;
+    }
+    
+    .gallery img {
+        width: 100%;
+        max-width: 320px;
+    }
+    
+    .wide-layout img:first-child {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .pop-text {
+        font-size: 2em;
+        letter-spacing: 3px;
+    }
+    
+    .infuse-heading {
+        font-size: 1.8em;
+    }
+    
+    .about h1 {
+        font-size: 2em;
+    }
+}
